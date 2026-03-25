@@ -1,2 +1,0 @@
-domain=oriontv.xyz
-token=z3kvgcminbrmglpqqvtg4isq2waaakqj
